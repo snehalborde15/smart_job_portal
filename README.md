@@ -77,53 +77,7 @@ http://localhost/phpmyadmin
    http://localhost/smart-job-portal1/
 📸 Screenshots
 
-### 🏠 Home Page
-![Home](screenshots/index.png)
-
----
-
-### 🔐 Register Page
-![Register](screenshots/register.png)
-
----
-
-### 📊 Dashboard
-![Dashboard](screenshots/dashboard.png)
-
----
-
-### 💼 Available Jobs
-![Jobs](screenshots/jobs.png)
-
----
-
-### 📂 My Applications
-![Applications](screenshots/myapplication.png)
-
----
-
-### 🎯 Recommended Jobs
-![Recommended](screenshots/recommend.png)
-
----
-
-### 🧠 Resume Analyzer
-![Resume Analyzer](screenshots/resumeanalyse.png)
-
----
-
-### 📈 Resume Match Analysis
-![Resume Analysis](screenshots/resumeanalyse2.png)
-
----
-
-### 🛠 Admin Panel
-![Admin Panel](screenshots/admin1.png)
-
----
-
-### 📋 Job Applications (Admin View)
-![Admin Applications](screenshots/admin2.png)
+#
 
    🎯 Highlights
 
