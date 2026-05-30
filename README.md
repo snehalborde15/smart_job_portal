@@ -79,6 +79,7 @@ http://localhost/phpmyadmin
 📸 Screenshots
 
 🏠 Home & Authentication
+
  Home Page
 <img width="1278" height="609" alt="index" src="https://github.com/user-attachments/assets/6e85f7ca-26fa-4213-b638-197331696c39" />
 
@@ -86,6 +87,7 @@ http://localhost/phpmyadmin
  <img width="919" height="535" alt="regist" src="https://github.com/user-attachments/assets/b0fa3313-2a07-4292-99f8-a9441c0c92a0" />
 
 👤 User Dashboard & Jobs
+
 Dashboard-
 <img width="1263" height="489" alt="dash" src="https://github.com/user-attachments/assets/fa47c1f9-9c64-4106-9d9f-1524f8eece2e" />
 
@@ -93,6 +95,7 @@ job listing-
 <img width="1240" height="764" alt="job" src="https://github.com/user-attachments/assets/05d732b7-d94b-472e-a5e1-5d670b2a108b" />
 
 🎯 Smart Features
+
 Job Recommendation-
 <img width="1208" height="539" alt="recommend" src="https://github.com/user-attachments/assets/bbbebcec-7785-48bb-afad-a336a85536af" />
 
@@ -100,11 +103,13 @@ My application-
 <img width="905" height="421" alt="myapplication" src="https://github.com/user-attachments/assets/16382abc-7d70-48d0-b451-9361d083498c" />
 
 📄 Resume Analysis
+
 Resume Analysis-
 <img width="927" height="727" alt="resumeanalyse" src="https://github.com/user-attachments/assets/dd190607-2a45-4cbd-a6d1-56ca3bb96a34" />
 <img width="897" height="752" alt="resumeanalyse2" src="https://github.com/user-attachments/assets/a5f996ac-6305-4fae-85ed-2c2ca72f054b" />
 
 🧑‍💼 Admin Panel
+
 Admin panel-
 <img width="1217" height="725" alt="admin1" src="https://github.com/user-attachments/assets/cfe47a8f-4a01-470f-a68c-3e68a415b932" />
 <img width="880" height="721" alt="admin2" src="https://github.com/user-attachments/assets/f9eccca5-1b4e-40f3-bfcf-e211670edae7" />
