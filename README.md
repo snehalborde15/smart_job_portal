@@ -75,9 +75,12 @@ http://localhost/phpmyadmin
 7. Run the project in browser:
 
    http://localhost/smart-job-portal1/
+
 📸 Screenshots
 
-#
+🏠 Home Page
+<img width="1217" height="725" alt="admin1" src="https://github.com/user-attachments/assets/d490203f-cb4b-47d6-aa8f-01154e153bd8" />
+
 
    🎯 Highlights
 
